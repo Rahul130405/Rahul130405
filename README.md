@@ -1,24 +1,25 @@
+
 ![Banner](./banner.png)
 
 <h1 align="center">Hi 👋, I'm Rahul Raj Jaiswal</h1>
 
 <h3 align="center">
-Full Stack Developer • Machine Learning Engineer • Building AI-Powered Products
+Machine Learning Developer • Full Stack Developer • Software Engineer
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;Machine+Learning+Engineer;Building+AI-Powered+Products;React+%7C+Node.js+%7C+FastAPI+%7C+GenAI;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=22&duration=3000&center=true&vCenter=true&width=750&lines=Machine+Learning+Developer;Full+Stack+Developer;Software+Engineer+%40+StartIQOS+AI;Building+AI-Powered+Applications;React+%7C+Next.js+%7C+FastAPI+%7C+PyTorch;Always+Learning+and+Building" />
 </p>
 
 <p align="center">
 
-<img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Focus-Machine%20Learning-blue?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/AI-Machine%20Learning-red?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Development-Full%20Stack-success?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/Currently-StartIQOS%20AI-success?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Research-IEEE%20Xplore-red?style=for-the-badge"/>
 
-<img src="https://img.shields.io/badge/Open%20To-Opportunities-orange?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Experience-Software%20Engineer-orange?style=for-the-badge"/>
 
 </p>
 
@@ -26,60 +27,96 @@ Full Stack Developer • Machine Learning Engineer • Building AI-Powered Produ
 
 # 🌐 Portfolio
 
-> **Explore my portfolio to see projects, experience, skills, and achievements.**
+> **Explore my portfolio to discover my projects, professional experience, technical skills, and achievements.**
 
 🔗 **Live Website:** https://rrj-portfolio.vercel.app/
 
 <p align="center">
-
 <a href="https://rrj-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Visit%20Portfolio-Live%20Demo-blue?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Visit%20Portfolio-Live%20Website-blue?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
 </p>
 
 ---
+
 # 👨‍💻 About Me
 
-🎓 Computer Science Undergraduate at **Chandigarh University**
+🎓 Computer Science & Engineering undergraduate at **Chandigarh University (2024–2028)**.
 
-💼 Full Stack Development Intern at **StartIQOS AI**
+💼 Worked as a **Software Engineer – Core Team at StartIQOS AI**, following my Full Stack Development internship.
 
-🚀 Joint Secretary at **TokenTitan Club**
+🚀 Joint Secretary at **TokenTitan Club, Chandigarh University**.
 
-🤖 Passionate about **Artificial Intelligence**, **Machine Learning**, and **Generative AI**
+🤖 Interested in **Artificial Intelligence, Machine Learning, Deep Learning, and Generative AI**.
 
-🌐 Building scalable Full Stack applications using **React**, **Next.js**, **Node.js**, and **FastAPI**
+🌐 Building scalable applications using **React, Next.js, Node.js, TypeScript, and FastAPI**.
 
-📄 Experienced in **RAG Applications**, **LangChain**, **FAISS**, **Computer Vision**, and **Document Intelligence**
+📄 Experienced in **RAG applications, LangChain, FAISS, Computer Vision, and Document Intelligence**.
 
-🔐 Exploring **Cybersecurity** and **Ethical Hacking**
+🔐 Interested in **Cybersecurity, Ethical Hacking, and Network Security**.
 
-🧩 Solved **200+ DSA Problems**
+🏗️ Knowledge of **System Design, Backend Engineering, and Scalable Application Architecture**.
 
-🏆 Winner of **Tekathon 4.0**
+🧩 Solved **200+ DSA problems** on LeetCode.
 
-🥈 Rank **6** at **IIT Roorkee National Social Summit**
+🏆 Winner of **Tekathon 4.0**.
+
+🥈 Secured **Rank 6 at IIT Roorkee National Social Summit 2026**.
+
+📚 Published research on Swin Transformer-based pneumonia detection in **IEEE Xplore**.
+
+---
+
+# 💼 Experience & Leadership
+
+### 🤖 Software Engineer – Core Team | StartIQOS AI
+**August 2026 – December 2026**
+
+- Contributed to the development and enhancement of an AI-powered Startup Operating System.
+- Designed and developed scalable full-stack features using React, TypeScript, Node.js, and modern web technologies.
+- Participated in technical planning, architecture discussions, and feature implementation.
+- Collaborated with founders and engineering teams to deliver production-ready solutions.
+
+### 💻 Full Stack Development Intern | StartIQOS AI
+**June 2026 – August 2026**
+
+- Developed frontend and backend features for an AI-powered Startup Operating System.
+- Built reusable frontend modules and integrated backend services and REST APIs.
+- Worked with React, TypeScript, Tailwind CSS, Node.js, and Express.js.
+
+### 🚀 Joint Secretary | TokenTitan Club
+**Chandigarh University**
+
+- Lead club operations and coordinate technical and community initiatives.
+- Organize workshops, hackathons, and technical events.
+- Coordinate teams and contribute to student engagement and club growth.
+
+### 🏅 Club Manager | TokenTitan Club
+**October 2025 – January 2026**
+
+- Managed club activities and coordinated team operations.
+- Organized technical workshops, hackathons, and community events.
+- Contributed to event planning, promotions, and execution.
 
 ---
 
 # 🚀 Currently Working On
 
-- 💻 Full Stack Development @ **StartIQOS AI**
-- 🤖 AI Startup Operating System
-- 📄 AI Document Intelligence Systems
-- 🌐 Modern Full Stack Applications
-- 📚 Advanced Data Structures & Algorithms
+- 🤖 AI-powered applications and intelligent systems.
+- 📄 Document Intelligence and Retrieval-Augmented Generation.
+- 🔐 Cryptographic security and quantum-readiness solutions.
+- 🌐 Scalable full-stack and backend applications.
+- 🏗️ System Design and software architecture.
 
 ---
 
-# 🌱 Currently Learning
+# 🌱 Technical Interests & Learning
 
-- System Design
-- Docker
-- PostgreSQL
-- AWS
-- AI Agents
+- System Design and Scalable Architecture
+- Docker and Containerization
+- PostgreSQL and Database Engineering
+- AWS and Cloud Computing
+- AI Agents and Agentic AI
 - Advanced Backend Engineering
 
 ---
@@ -89,183 +126,148 @@ Full Stack Developer • Machine Learning Engineer • Building AI-Powered Produ
 ## 💻 Languages
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=python"/>
-
-<img src="https://skillicons.dev/icons?i=cpp"/>
-
-<img src="https://skillicons.dev/icons?i=c"/>
-
-<img src="https://skillicons.dev/icons?i=java"/>
-
-<img src="https://skillicons.dev/icons?i=javascript"/>
-
-<img src="https://skillicons.dev/icons?i=typescript"/>
-
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,javascript,typescript"/>
 </p>
 
----
-
-## 🌐 Full Stack Development
+## 🌐 Frontend Development
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=react"/>
-
-<img src="https://skillicons.dev/icons?i=nextjs"/>
-
-<img src="https://skillicons.dev/icons?i=nodejs"/>
-
-<img src="https://skillicons.dev/icons?i=express"/>
-
-<img src="https://skillicons.dev/icons?i=django"/>
-
-<img src="https://skillicons.dev/icons?i=fastapi"/>
-
-<img src="https://skillicons.dev/icons?i=tailwind"/>
-
-<img src="https://skillicons.dev/icons?i=html"/>
-
-<img src="https://skillicons.dev/icons?i=css"/>
-
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind"/>
 </p>
 
----
+## ⚙️ Backend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi"/>
+</p>
 
 ## 🤖 AI / Machine Learning
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=pytorch"/>
-
-<img src="https://skillicons.dev/icons?i=tensorflow"/>
-
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
 </p>
 
-**OpenCV • Scikit-Learn • Transformers • LangChain • FAISS • NLP • Deep Learning • Computer Vision**
-
----
+**Additional Technologies:** OpenCV • Scikit-learn • Transformers • LangChain • FAISS • NLP • Deep Learning • Computer Vision • RAG
 
 ## 🗄️ Databases
 
 <p>
-
-<img src="https://skillicons.dev/icons?i=mongodb"/>
-
-<img src="https://skillicons.dev/icons?i=mysql"/>
-
-<img src="https://skillicons.dev/icons?i=postgres"/>
-
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres"/>
 </p>
 
----
+## ☁️ DevOps & Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman,docker,aws"/>
+</p>
 
 ## 🔐 Cybersecurity
 
 **Kali Linux • Nmap • Metasploit • Burp Suite • Network Security • Ethical Hacking**
 
----
+## 🏗️ Core Computer Science & Design
 
-## 🛠️ Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git"/>
-
-<img src="https://skillicons.dev/icons?i=github"/>
-
-<img src="https://skillicons.dev/icons?i=linux"/>
-
-<img src="https://skillicons.dev/icons?i=vscode"/>
-
-<img src="https://skillicons.dev/icons?i=postman"/>
-
-</p>
-
----
-
-## 📚 Core Computer Science
-
-**Data Structures & Algorithms**
-
-**Object-Oriented Programming**
-
-**Database Management Systems**
-
-**Operating Systems**
-
-**Computer Networks**
+- Data Structures & Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- System Design
+- Software Architecture
 
 ---
 
 # 🚀 Featured Projects
 
-## 📚 EduBits
+## 📚 EduBits – Student Learning Platform
 
-Student learning platform integrating **PYQs, Notes, Quizzes, Authentication, and Academic Productivity Tools**.
+A centralized student learning platform integrating PYQs, notes, quizzes, authentication, and academic productivity tools.
 
-**Tech Stack**
+**Tech Stack:** Next.js • TypeScript • Tailwind CSS
 
-Next.js • TypeScript • Tailwind CSS
-
----
-
-## 🤖 StartIQOS AI
-
-Worked as a **Full Stack Development Intern** building an AI-powered Startup Operating System with scalable frontend and backend modules.
-
-**Tech Stack**
-
-React • TypeScript • Node.js • Express.js
+🔗 [Live Website](https://edubits0.vercel.app/)
 
 ---
 
-## 🩺 Pneumonia Detection using Swin Transformer
+## 🔐 Koot-Niti – Cryptographic Risk & Quantum Readiness Platform
 
-Vision Transformer based medical image classification model achieving **95.83% Accuracy**.
+A cryptographic risk assessment platform for identifying vulnerable cryptographic primitives, security classification, and quantum-readiness analysis.
 
-**Tech Stack**
+**Tech Stack:** Go • Cryptography • SARIF • CBOM
 
-Python • PyTorch • OpenCV
-
----
-
-## 📄 InsightPDF
-
-AI-powered Document Intelligence System using **Retrieval-Augmented Generation (RAG)**.
-
-**Tech Stack**
-
-LangChain • FAISS • FastAPI
+🔗 [GitHub Repository](https://github.com/Rahul130405/Koot-Niti) • [Live Website](https://koot-niti.vercel.app/)
 
 ---
 
-## 🔗 ChainVote
+## 🩺 SwinPneumonia-Net – Pneumonia Detection
 
-Blockchain-inspired secure digital voting platform using **AES-256 Encryption** and **SHA-256 Hashing**.
+A Swin Transformer-based medical image classification system for detecting pneumonia from chest X-ray images, achieving **95.83% test accuracy**.
+
+**Tech Stack:** Python • PyTorch • OpenCV • Computer Vision
+
+🔗 [GitHub Repository](https://github.com/Rahul130405/-SwinPneumonia-Net) • [Published Research Paper – IEEE Xplore](https://ieeexplore.ieee.org/document/11747181)
+
+---
+
+## 🔗 ChainVote – Secure Voting System
+
+A blockchain-inspired secure digital voting platform using AES-256 encryption and SHA-256 hashing for data confidentiality and integrity.
+
+**Tech Stack:** Django • Python • Cryptography
+
+🔗 [GitHub Repository](https://github.com/Rahul130405/CHAINVOTE) • [Live Website](https://chainvote-rrj.vercel.app/)
+
+---
+
+## 📄 InsightPDF – Document Intelligence System
+
+An AI-powered document intelligence application using Retrieval-Augmented Generation for context-aware document querying.
+
+**Tech Stack:** LangChain • FAISS • FastAPI • RAG
+
+---
+
+## 🌐 Developer Portfolio
+
+A responsive personal portfolio showcasing my professional experience, projects, technical skills, achievements, and research.
+
+**Tech Stack:** Next.js • TypeScript • Tailwind CSS • Framer Motion • Resend
+
+🔗 [GitHub Repository](https://github.com/Rahul130405/PORTFOLIO) • [Live Website](https://rrj-portfolio.vercel.app/)
+
+---
+
+## 🤖 JALNITI – AI-Based Water Intelligence
+
+An AI-powered project focused on water-related information and intelligent user interaction.
+
+**Tech Stack:** Python • Flask • AI • NLP
 
 ---
 
 ## 💧 AI Groundwater Chatbot
 
-NLP-powered chatbot for groundwater information retrieval.
+An NLP-powered chatbot designed to retrieve and provide groundwater-related information.
 
 ---
 
-# 🔥 GitHub Streak
+# 🏆 Achievements & Research
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rahul130405&theme=tokyonight" alt="GitHub Streak" />
-</p>
+- 🥇 Winner – **Tekathon 4.0**.
+- 🥈 Rank 6 – **IIT Roorkee National Social Summit 2026**.
+- 💻 Solved **200+ DSA problems** on LeetCode.
+- 📚 Published research paper on Swin Transformer-based pneumonia detection in **IEEE Xplore**.
+- 🎓 Presented research at **I2ITCON 2026**, IEEE Pune Section.
+
+🔗 [Read Published Research – IEEE Xplore](https://ieeexplore.ieee.org/document/11747181)
 
 ---
-
 
 # 🌐 Connect With Me
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/rahulrajjaiswal">
+<a href="https://www.linkedin.com/in/rahulrajjaiswal/">
 <img src="https://skillicons.dev/icons?i=linkedin" width="55"/>
 </a>
 
@@ -283,6 +285,12 @@ NLP-powered chatbot for groundwater information retrieval.
 
 </p>
 
+<p align="center">
+<a href="https://rrj-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge&logo=vercel"/>
+</a>
+</p>
+
 ---
 
 # 💡 Motto
@@ -291,14 +299,12 @@ NLP-powered chatbot for groundwater information retrieval.
 
 > **"Success is built one commit at a time."**
 
-> *Learn • Build • Share • Repeat*
+*Learn • Build • Share • Repeat*
 
 </p>
 
 ---
 
 <p align="center">
-
 <img src="https://komarev.com/ghpvc/?username=Rahul130405&style=for-the-badge&color=blue"/>
-
 </p>
